@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Personal profile page of Your Name, a student learning web development.">
+    <title>About Me</title>
+    <style>
+      img { display: block; margin: 0 auto; }
+    </style>
+  </head>
+  <body>
+
+    <header>
+      <h1>Ocampo, Jade Catherine</h1>
+      <nav aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="about">
+        <h2>About me</h2>
+        <p>
+          Hi! I'm a student taking Web Systems and Technologies. I'm learning how to
+          build clean, accessible websites that everyone can use, and I'm excited to
+          grow my skills in web development.
+        </p>
+
+        <img src="photo.jpg" alt="Me smiling at the camera with long dark hair, wearing a white collared school uniform and a lanyard" width="300" height="313">
+
+        <h2>What I like</h2>
+        <ul>
+          <li>Reading books</li>
+          <li>Listening to music</li>
+          <li> Riding my bike</li>
+        </ul>
+      </section>
+
+      <section id="contact">
+        <h2>Contact me</h2>
+        <form>
+          <p>
+            <label for="name">Full name</label><br>
+            <input id="name" name="name" type="text" autocomplete="name" required>
+          </p>
+
+          <p>
+            <label for="email">jadecatherine.ocampo@perpetual.edu.ph</label><br>
+            <input id="email" name="email" type="email" autocomplete="email" required>
+          </p>
+
+          <fieldset>
+            <legend>Preferred contact</legend>
+            <label><input type="radio" name="c" value="email"> Email</label>
+            <label><input type="radio" name="c" value="phone"> Phone</label>
+          </fieldset>
+
+          <p>
+            <button type="submit">Send</button>
+          </p>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 Ocampo, Jade Catherine </p>
+    </footer>
+
+  </body>
+</html>
